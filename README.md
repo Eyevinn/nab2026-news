@@ -35,7 +35,7 @@ claude
 
 ## Deploy
 
-Deployed on [Open Source Cloud](https://www.osaas.io) as a `nodejs` app mapped to the managed domain `nab2026.apps.osaas.io`. See [`CLAUDE.md`](CLAUDE.md) for the full team handbook and deployment notes.
+Deployed on [Open Source Cloud](https://www.liivo.ai/) as a `nodejs` app mapped to the managed domain `nab2026.apps.osaas.io`. See [`CLAUDE.md`](CLAUDE.md) for the full team handbook and deployment notes.
 
 ## Architecture
 
